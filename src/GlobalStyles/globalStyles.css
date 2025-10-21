@@ -46,3 +46,8 @@ button{
     background-color: transparent;
     color: var(--text-100);
 }
+
+main{
+    width: 100%;
+    height: 100%;
+}
