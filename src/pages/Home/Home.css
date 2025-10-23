@@ -1,0 +1,62 @@
+.homeContainer h2 {
+    font-size: 1.6rem;
+}
+
+.dasboardContainer {
+    /* width: 100%;
+    height: 100%; }*/
+    /* margin-top: 1.2rem; */
+    /* background-color: var(--bg-100); */
+    /* border-radius: .6rem; */
+    /* padding: 1.2rem; */
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    grid-column-gap: 0;
+    grid-row-gap: 0;
+    /* outline: solid red; */
+}
+
+.postContainer {
+    /* grid-area: fila-inicio / columna-inicio / fila-fin / columna-fin; */
+    grid-area: 1 / 1 / 2 / 4;
+    margin-bottom: 1rem;
+    /* outline: solid blue; */
+}
+
+.photosContainer {
+    grid-area: 1 / 4 / 4 / 6;
+    /* background-color: green;
+    outline: solid green; */
+} 
+
+.usersContainer {
+    grid-area: 2 / 1 / 5 / 4;
+    /* background-color: purple;*/
+    /* outline: solid purple;  */
+    margin-top: 1rem;
+    margin-right: 1rem;
+    padding-right: 1rem;
+}
+
+.usersContainer h2{
+    margin-bottom: 1rem;
+}
+
+.todosContainer {
+    grid-area: 3 / 4 / 5 / 6;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: .6rem;
+
+}
+
+.commentsContainer {
+    grid-area: 5 / 1 / 6 / 6;
+    /* outline: pink; */
+    /* background-color: pink; */
+    display: flex;
+    gap: 1rem;
+    overflow-x: auto;
+}
